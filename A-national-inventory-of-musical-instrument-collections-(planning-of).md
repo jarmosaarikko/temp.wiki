@@ -1,8 +1,9 @@
 **Muista, että ChatGPT kehuu ja myötäilee kysyjän näkemyksiä!**  
 Chatting  through [duck.ai](https://duck.ai/) using ChatGPT and Gemma
- 
+
+---
 > INPUT
-> search finnish missinary museum  run by finnish missionary society for any musical instruments in their collection. Find any possible sources and make a list wirh references.
+> search Finnish missionary society museum  run by Finnish Missionary Society for any musical instruments in their collection. Find any possible sources and make a list wirh references.
 
 **ChatGPT-6 Luna**
 
@@ -31,7 +32,7 @@ Read more:
 - https://www.museums.com.na/component/content/article/51-making-connections-with-the-finnish-museum-sector?catid=10&Itemid=525
 - https://sites.utu.fi/intertwined-histories/martti-rautanens-collection-of-aawambo-artefacts-in-finland/
 
-
+---
 > INPUT
 > make a list of Finnish musical instrument collections including  current and previously closed down, merged or destroyed collections. Include the number of different instruments if known, and the number of items in each collection.  Provide the owner or manager of the collection with contact information,  Provide the confirmed source for numerical information. 
 
@@ -112,6 +113,8 @@ Read more:
 - https://researchportal.helsinki.fi/en/equipments/university-of-helsinki-music-research-laboratory/
 
 ---
+# How to make a study and inventory of Finnish musical instrument collections?
+
 > INPUT
 > We will definitely need a national inventory of historical and current musical instruments in collections, either on display or stored, both in public museums as well as private collections of more than 50 instruments.   
 > Write the research procedure for this type of research, the methods, and  data collection methods,  e.g. surveys or visits, how to store the data (which parameters, which format, where to store).  I can use a Github repository or google drive if necessary.
